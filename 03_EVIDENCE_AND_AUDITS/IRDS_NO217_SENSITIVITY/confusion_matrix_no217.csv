@@ -1,0 +1,9 @@
+model,actual_incorrect,predicted_incorrect,count
+TCN,0,0,1715
+TCN,0,1,280
+TCN,1,0,97
+TCN,1,1,422
+ST-GCN,0,0,1451
+ST-GCN,0,1,544
+ST-GCN,1,0,181
+ST-GCN,1,1,338

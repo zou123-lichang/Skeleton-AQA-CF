@@ -1,0 +1,104 @@
+{
+  "coverage": {
+    "eligible_sequences": 267,
+    "eligible_subjects": 16,
+    "minimum_probability": 0.7,
+    "selection": "outer-test true incorrect AND predicted incorrect AND probability threshold"
+  },
+  "optimization": {
+    "steps": 200,
+    "learning_rate": 0.01,
+    "target_probability": 0.3,
+    "methods": {
+      "ScoreOnly": {
+        "l1": 0.0,
+        "smooth": 0.0,
+        "bone": 0.0
+      },
+      "L1+Smooth": {
+        "l1": 0.01,
+        "smooth": 0.5,
+        "bone": 0.0
+      },
+      "Full+Bone": {
+        "l1": 0.01,
+        "smooth": 0.5,
+        "bone": 0.5
+      }
+    }
+  },
+  "results": {
+    "target_probability": 0.3,
+    "methods": {
+      "ScoreOnly": {
+        "n": 267,
+        "subjects": 16,
+        "success_rate": 0.9700374531835206,
+        "successful_subject_rate": 0.9375,
+        "median_subject_success_rate": 1.0,
+        "original_probability_mean": 0.9484800361515431,
+        "cf_probability_mean": 0.11552137516493245,
+        "l1_mean": 0.17453810569833728,
+        "l1_median": 0.16518636047840118,
+        "smooth_mean": 0.005548364063921081,
+        "smooth_median": 0.0032165602315217257,
+        "bone_deviation_mean": 0.19366720885261615,
+        "bone_deviation_median": 0.17655138671398163,
+        "velocity_deviation_mean": 0.016761939444192006,
+        "velocity_deviation_median": 0.014710135757923126,
+        "acceleration_deviation_mean": 0.016352768221779373,
+        "acceleration_deviation_median": 0.014210092835128307,
+        "jerk_deviation_mean": 0.025725845763745824,
+        "jerk_deviation_median": 0.021954810246825218
+      },
+      "L1+Smooth": {
+        "n": 267,
+        "subjects": 16,
+        "success_rate": 0.9662921348314607,
+        "successful_subject_rate": 0.9375,
+        "median_subject_success_rate": 1.0,
+        "original_probability_mean": 0.9484800361515431,
+        "cf_probability_mean": 0.11589045656442425,
+        "l1_mean": 0.1726636238368263,
+        "l1_median": 0.16274665296077728,
+        "smooth_mean": 0.0047503482413692715,
+        "smooth_median": 0.0027790935710072517,
+        "bone_deviation_mean": 0.19171308117747754,
+        "bone_deviation_median": 0.17428623139858246,
+        "velocity_deviation_mean": 0.016328359573856276,
+        "velocity_deviation_median": 0.014719290658831596,
+        "acceleration_deviation_mean": 0.014179170725532295,
+        "acceleration_deviation_median": 0.012555633671581745,
+        "jerk_deviation_mean": 0.020956327536139876,
+        "jerk_deviation_median": 0.0179232656955719
+      },
+      "Full+Bone": {
+        "n": 267,
+        "subjects": 16,
+        "success_rate": 0.9101123595505618,
+        "successful_subject_rate": 0.875,
+        "median_subject_success_rate": 1.0,
+        "original_probability_mean": 0.9484800361515431,
+        "cf_probability_mean": 0.12566396841479158,
+        "l1_mean": 0.1583802601957366,
+        "l1_median": 0.1471737176179886,
+        "smooth_mean": 0.004694045935367227,
+        "smooth_median": 0.002719003474339843,
+        "bone_deviation_mean": 0.08890396566653436,
+        "bone_deviation_median": 0.06454607099294662,
+        "velocity_deviation_mean": 0.016803912891681944,
+        "velocity_deviation_median": 0.015411117114126682,
+        "acceleration_deviation_mean": 0.015386416942181156,
+        "acceleration_deviation_median": 0.013462655246257782,
+        "jerk_deviation_mean": 0.023250222354359952,
+        "jerk_deviation_median": 0.020123587921261787
+      }
+    },
+    "full_vs_scoreonly": {
+      "bone_deviation_reduction_vs_scoreonly": 0.5409446638217846,
+      "velocity_deviation_reduction_vs_scoreonly": -0.0025040925383179287,
+      "acceleration_deviation_reduction_vs_scoreonly": 0.05909404857283952,
+      "jerk_deviation_reduction_vs_scoreonly": 0.09623098234051636
+    }
+  }
+}

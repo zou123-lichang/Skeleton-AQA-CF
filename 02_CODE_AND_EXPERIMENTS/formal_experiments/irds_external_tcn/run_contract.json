@@ -1,0 +1,25 @@
+{
+  "data": "D:\\code\\From_11111\\data\\IntelliRehabDS\\prepared\\irds_25j.npz",
+  "shape": [
+    2575,
+    3,
+    100,
+    25
+  ],
+  "subjects": 30,
+  "gestures": 9,
+  "incorrect": 528,
+  "model": "tcn",
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seed": 2026,
+  "epochs": 60,
+  "patience": 12,
+  "device": "cuda",
+  "torch": "2.11.0+cu130"
+}

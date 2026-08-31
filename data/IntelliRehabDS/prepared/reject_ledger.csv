@@ -1,0 +1,15 @@
+filename,reason
+202_18_2_1_3_stand.txt,uncertain_label_3
+202_18_3_2_3_stand.txt,uncertain_label_3
+202_18_4_21_3_stand.txt,uncertain_label_3
+202_18_4_22_3_stand.txt,uncertain_label_3
+204_18_8_14_3_chair.txt,uncertain_label_3
+204_18_8_15_3_chair.txt,uncertain_label_3
+206_18_4_1_2_chair.txt,fewer_than_16_valid_frames: 14
+209_18_8_1_2_wheelchair.txt,fewer_than_16_valid_frames: 13
+210_18_7_1_3_wheelchair.txt,uncertain_label_3
+210_18_8_1_3_wheelchair.txt,uncertain_label_3
+211_18_6_5_3_stand.txt,uncertain_label_3
+211_18_7_5_3_stand.txt,uncertain_label_3
+211_18_7_6_3_stand.txt,uncertain_label_3
+214_18_6_5_3_Stand-frame.txt,uncertain_label_3

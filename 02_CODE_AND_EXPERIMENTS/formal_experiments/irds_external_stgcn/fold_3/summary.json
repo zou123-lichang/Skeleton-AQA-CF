@@ -1,0 +1,38 @@
+{
+  "fold": 3,
+  "family": "stgcn",
+  "best_epoch": 3,
+  "best_validation_auroc": 0.8644578313253012,
+  "threshold": 0.26224228739738464,
+  "positive_weight": 3.735897435897436,
+  "test": {
+    "n": 364,
+    "subjects": 5,
+    "incorrect": 106,
+    "auroc": 0.855821266637414,
+    "balanced_accuracy": 0.7679172151528448,
+    "macro_f1": 0.765682941203137,
+    "incorrect_recall": 0.6792452830188679,
+    "specificity": 0.8565891472868217,
+    "brier": 0.13466047607165726,
+    "tn": 221,
+    "fp": 37,
+    "fn": 34,
+    "tp": 72
+  },
+  "gesture_prevalence_baseline": {
+    "n": 364,
+    "subjects": 5,
+    "incorrect": 106,
+    "auroc": 0.44019672370922913,
+    "balanced_accuracy": 0.4162644434693579,
+    "macro_f1": 0.4039363879703984,
+    "incorrect_recall": 0.3867924528301887,
+    "specificity": 0.44573643410852715,
+    "brier": 0.23640862971451332,
+    "tn": 115,
+    "fp": 143,
+    "fn": 65,
+    "tp": 41
+  }
+}

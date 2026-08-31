@@ -1,0 +1,20 @@
+{
+  "data": "D:\\code\\From_11111\\data\\IntelliRehabDS\\prepared_no217\\irds_25j.npz",
+  "data_sha256": "f61be0fd92f58556559d08e5a900d23111871573b2e38112c71dcb520ccfa4e7",
+  "experiment_dir": "D:\\code\\From_11111\\02_CODE_AND_EXPERIMENTS\\formal_experiments\\irds_external_tcn_no217",
+  "checkpoint_sha256": {
+    "0": "eaafc650dcf238d043102267565869a72d9640fa5ad3380d8549a7bb9d4364af",
+    "1": "28e5090b4b10f4821afc8c002900eed6d3cee702b89507ce937382c831affc17",
+    "2": "3eec91c4647cac4834304fa4b1f4bbe2f7e50a597f10ea5ecf1e37a5fa2575ff",
+    "3": "60f7f5d2443f31ff2714bbc81a2640580dbfc00e585d37414072a95f69ac9d27",
+    "4": "88620bfdaca116841ad9b5442c7f0540a223247f0524c23a935640f9917c6995"
+  },
+  "minimum_probability": 0.7,
+  "target_probability": 0.3,
+  "steps": 200,
+  "learning_rate": 0.01,
+  "batch_size": 32,
+  "max_per_fold": 0,
+  "device": "cuda",
+  "torch": "2.11.0+cu130"
+}

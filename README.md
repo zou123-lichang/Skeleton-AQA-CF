@@ -194,3 +194,8 @@ will be updated after publication.
 
 This code is released under the MIT License. The KIMORE dataset is governed by
 its own terms of use and is not redistributed here.
+
+
+## JSR submission reproducibility snapshot
+
+The frozen IntelliRehabDS participant-disjoint replication, subject-217 sensitivity analysis, retained numerical artifacts, and data boundary are documented in [`JSR_RELEASE_README.md`](JSR_RELEASE_README.md).

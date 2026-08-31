@@ -1,0 +1,20 @@
+{
+  "release_date": "2026-08-31",
+  "source_repository": "https://github.com/zou123-lichang/Skeleton-AQA-CF",
+  "files_checked": 139,
+  "forbidden_binary_suffixes": [
+    ".npz",
+    ".pkl",
+    ".pt",
+    ".pth",
+    ".rar",
+    ".zip"
+  ],
+  "forbidden_files_found": [],
+  "secret_pattern_hits": [],
+  "raw_or_processed_skeleton_arrays_included": false,
+  "model_checkpoints_included": false,
+  "manuscript_files_included": false,
+  "release_tree_test_result": "7 passed in 3.90s using local prepared arrays; temporary NPZ copies removed before staging",
+  "status": "PASS"
+}

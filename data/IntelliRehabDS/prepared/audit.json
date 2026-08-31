@@ -1,0 +1,22 @@
+{
+  "archive_bytes": 198985485,
+  "archive_md5": "c243bcdbd1492e4928032e158accdd29",
+  "archive_integrity_ok": true,
+  "raw_simplified_files": 2589,
+  "raw_subject_ids": 30,
+  "accepted_sequences": 2575,
+  "rejected_sequences": 14,
+  "uncertain_label_rejections": 12,
+  "short_or_invalid_rejections": 2,
+  "accepted_subject_ids": 30,
+  "gestures": 9,
+  "correct_sequences": 2047,
+  "incorrect_sequences": 528,
+  "shape": [
+    2575,
+    3,
+    100,
+    25
+  ],
+  "raw_contract_ok": true
+}

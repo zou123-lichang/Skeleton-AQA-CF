@@ -1,0 +1,124 @@
+{
+  "run_contract": {
+    "data": "D:\\code\\From_11111\\data\\IntelliRehabDS\\prepared_no217\\irds_25j.npz",
+    "data_sha256": "f61be0fd92f58556559d08e5a900d23111871573b2e38112c71dcb520ccfa4e7",
+    "experiment_dir": "D:\\code\\From_11111\\02_CODE_AND_EXPERIMENTS\\formal_experiments\\irds_external_tcn_no217",
+    "checkpoint_sha256": {
+      "0": "eaafc650dcf238d043102267565869a72d9640fa5ad3380d8549a7bb9d4364af",
+      "1": "28e5090b4b10f4821afc8c002900eed6d3cee702b89507ce937382c831affc17",
+      "2": "3eec91c4647cac4834304fa4b1f4bbe2f7e50a597f10ea5ecf1e37a5fa2575ff",
+      "3": "60f7f5d2443f31ff2714bbc81a2640580dbfc00e585d37414072a95f69ac9d27",
+      "4": "88620bfdaca116841ad9b5442c7f0540a223247f0524c23a935640f9917c6995"
+    },
+    "minimum_probability": 0.7,
+    "target_probability": 0.3,
+    "steps": 200,
+    "learning_rate": 0.01,
+    "batch_size": 32,
+    "max_per_fold": 0,
+    "device": "cuda",
+    "torch": "2.11.0+cu130"
+  },
+  "coverage": {
+    "eligible_sequences": 272,
+    "eligible_subjects": 14,
+    "minimum_probability": 0.7,
+    "selection": "outer-test true incorrect AND predicted incorrect AND probability threshold"
+  },
+  "optimization": {
+    "steps": 200,
+    "learning_rate": 0.01,
+    "target_probability": 0.3,
+    "methods": {
+      "ScoreOnly": {
+        "l1": 0.0,
+        "smooth": 0.0,
+        "bone": 0.0
+      },
+      "L1+Smooth": {
+        "l1": 0.01,
+        "smooth": 0.5,
+        "bone": 0.0
+      },
+      "Full+Bone": {
+        "l1": 0.01,
+        "smooth": 0.5,
+        "bone": 0.5
+      }
+    }
+  },
+  "results": {
+    "target_probability": 0.3,
+    "methods": {
+      "ScoreOnly": {
+        "n": 272,
+        "subjects": 14,
+        "success_rate": 1.0,
+        "successful_subject_rate": 1.0,
+        "median_subject_success_rate": 1.0,
+        "original_probability_mean": 0.9417166698943166,
+        "cf_probability_mean": 0.08017400552104365,
+        "l1_mean": 0.15322302544818206,
+        "l1_median": 0.14441070705652237,
+        "smooth_mean": 0.005788626764971174,
+        "smooth_median": 0.002970911329612136,
+        "bone_deviation_mean": 0.16091633788036072,
+        "bone_deviation_median": 0.1434899866580963,
+        "velocity_deviation_mean": 0.015075183232992832,
+        "velocity_deviation_median": 0.012754029128700495,
+        "acceleration_deviation_mean": 0.014853017628946178,
+        "acceleration_deviation_median": 0.01229013316333294,
+        "jerk_deviation_mean": 0.023074836285291788,
+        "jerk_deviation_median": 0.018947972916066647
+      },
+      "L1+Smooth": {
+        "n": 272,
+        "subjects": 14,
+        "success_rate": 0.9963235294117647,
+        "successful_subject_rate": 1.0,
+        "median_subject_success_rate": 1.0,
+        "original_probability_mean": 0.9417166698943166,
+        "cf_probability_mean": 0.08049710202270516,
+        "l1_mean": 0.15139081760528772,
+        "l1_median": 0.14100893586874008,
+        "smooth_mean": 0.004914436031707309,
+        "smooth_median": 0.0024750485317781568,
+        "bone_deviation_mean": 0.15912111678763347,
+        "bone_deviation_median": 0.1416071504354477,
+        "velocity_deviation_mean": 0.01494576341664309,
+        "velocity_deviation_median": 0.013182146474719048,
+        "acceleration_deviation_mean": 0.013371997263782439,
+        "acceleration_deviation_median": 0.01091028656810522,
+        "jerk_deviation_mean": 0.019651532411979346,
+        "jerk_deviation_median": 0.01532749505713582
+      },
+      "Full+Bone": {
+        "n": 272,
+        "subjects": 14,
+        "success_rate": 0.9926470588235294,
+        "successful_subject_rate": 1.0,
+        "median_subject_success_rate": 1.0,
+        "original_probability_mean": 0.9417166698943166,
+        "cf_probability_mean": 0.08915915874668452,
+        "l1_mean": 0.13915194088921828,
+        "l1_median": 0.1270368993282318,
+        "smooth_mean": 0.004883919350718583,
+        "smooth_median": 0.0024525183252990246,
+        "bone_deviation_mean": 0.0718975987037993,
+        "bone_deviation_median": 0.04432733543217182,
+        "velocity_deviation_mean": 0.015372973419931334,
+        "velocity_deviation_median": 0.013641779776662588,
+        "acceleration_deviation_mean": 0.014376599722548717,
+        "acceleration_deviation_median": 0.011881771963089705,
+        "jerk_deviation_mean": 0.02157240790171165,
+        "jerk_deviation_median": 0.0172977140173316
+      }
+    },
+    "full_vs_scoreonly": {
+      "bone_deviation_reduction_vs_scoreonly": 0.5531988880007059,
+      "velocity_deviation_reduction_vs_scoreonly": -0.019753669480233747,
+      "acceleration_deviation_reduction_vs_scoreonly": 0.032075495922727335,
+      "jerk_deviation_reduction_vs_scoreonly": 0.06511111779968748
+    }
+  }
+}

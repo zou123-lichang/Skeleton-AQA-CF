@@ -1,0 +1,10 @@
+{
+  "checked_on": "2026-08-31",
+  "environment": "fms_cf",
+  "python": "3.10.20",
+  "torch": "2.11.0+cu130",
+  "cuda_runtime": "13.0",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "status": "PASS"
+}

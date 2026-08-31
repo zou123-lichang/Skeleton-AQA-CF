@@ -1,0 +1,9 @@
+claim_id,location,reported_value,source_file,source_locator
+M-IRDS-PRIMARY-TCN,Main abstract/results/Table 3,AUROC 0.807; balanced accuracy 0.803,D:\code\From_11111\02_CODE_AND_EXPERIMENTS\formal_experiments\irds_external_tcn\summary.json,model; subject_bootstrap_95ci
+M-IRDS-NO217-TCN,Main abstract/results/Table 3,AUROC 0.896; balanced accuracy 0.836,D:\code\From_11111\02_CODE_AND_EXPERIMENTS\formal_experiments\irds_external_tcn_no217\summary.json,model; subject_bootstrap_95ci
+M-IRDS-PRIMARY-CF,Main abstract/results/Table 3,success 0.910; bone reduction 0.541,D:\code\From_11111\02_CODE_AND_EXPERIMENTS\formal_experiments\irds_external_tcn_counterfactual\summary.json,results.methods.Full+Bone; results.full_vs_scoreonly
+M-IRDS-NO217-CF,Main abstract/results/Table 3,success 0.993; bone reduction 0.553,D:\code\From_11111\02_CODE_AND_EXPERIMENTS\formal_experiments\irds_external_tcn_counterfactual_no217\summary.json,results.methods.Full+Bone; results.full_vs_scoreonly
+M-IRDS-AUDIT,Main Methods,2575 to 2514; 61 excluded,D:\code\From_11111\data\IntelliRehabDS\prepared_no217\audit.json,pre_exclusion_accepted_sequences; excluded_accepted_sequences; accepted_sequences
+M-IRDS-GATE,Main Results/Discussion,CONDITIONAL-GO; AUROC stability FAIL,D:\code\From_11111\03_EVIDENCE_AND_AUDITS\IRDS_NO217_SENSITIVITY\sensitivity_gate.json,verdict; failed_criteria; gates
+M-KIMORE-CF,Main abstract/results/Tables 1-2,target error and constraint summaries,D:\code\From_11111\02_CODE_AND_EXPERIMENTS\formal_experiments\scirep_sample_v1\summaries\counterfactual_exercise_summary.csv,exercise/method/margin rows; aggregated source
+M-KIMORE-TCN,Main Results/Table 1,TCN SRCC and constraint reductions,D:\code\From_11111\02_CODE_AND_EXPERIMENTS\formal_experiments\scirep_tcn_v2\tables\architecture_transfer_table.csv,architecture-transfer aggregation

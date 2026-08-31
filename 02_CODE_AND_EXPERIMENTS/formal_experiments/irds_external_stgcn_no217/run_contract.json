@@ -1,0 +1,30 @@
+{
+  "data": "D:\\code\\From_11111\\data\\IntelliRehabDS\\prepared_no217\\irds_25j.npz",
+  "data_sha256": "f61be0fd92f58556559d08e5a900d23111871573b2e38112c71dcb520ccfa4e7",
+  "folds_file": "D:\\code\\From_11111\\data\\IntelliRehabDS\\prepared_no217\\subject_folds.json",
+  "folds_sha256": "0b4c2d553a184e651b6589e551bd028c3ca6da81e064a5687ccb98d3084e3bb8",
+  "shape": [
+    2514,
+    3,
+    100,
+    25
+  ],
+  "subjects": 29,
+  "gestures": 9,
+  "incorrect": 519,
+  "model": "stgcn",
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seed": 2026,
+  "epochs": 60,
+  "patience": 12,
+  "batch_size": 32,
+  "bootstrap_repetitions": 2000,
+  "device": "cuda",
+  "torch": "2.11.0+cu130"
+}

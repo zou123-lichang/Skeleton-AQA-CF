@@ -1,0 +1,250 @@
+{
+  "model": {
+    "n": 2575,
+    "subjects": 30,
+    "incorrect": 528,
+    "auroc": 0.7317027135053514,
+    "balanced_accuracy": 0.7503862822163995,
+    "macro_f1": 0.7069131504939319,
+    "incorrect_recall": 0.7064393939393939,
+    "specificity": 0.794333170493405,
+    "brier": 0.1492589724826771,
+    "tn": 1626,
+    "fp": 421,
+    "fn": 155,
+    "tp": 373
+  },
+  "gesture_prevalence_baseline": {
+    "n": 2575,
+    "subjects": 30,
+    "incorrect": 528,
+    "auroc": 0.5276564188539031,
+    "balanced_accuracy": 0.5749517031576142,
+    "macro_f1": 0.5113114068324185,
+    "incorrect_recall": 0.6022727272727273,
+    "specificity": 0.5476306790425012,
+    "brier": 0.1710654272146757,
+    "tn": 1121,
+    "fp": 926,
+    "fn": 210,
+    "tp": 318
+  },
+  "subject_bootstrap_95ci": {
+    "auroc": {
+      "lower": 0.6366434183605898,
+      "upper": 0.8221225373072694
+    },
+    "balanced_accuracy": {
+      "lower": 0.6808227392523681,
+      "upper": 0.7996537932283818
+    },
+    "macro_f1": {
+      "lower": 0.6132694678866304,
+      "upper": 0.7659078367836347
+    },
+    "incorrect_recall": {
+      "lower": 0.5691757040889724,
+      "upper": 0.7882477216238607
+    },
+    "specificity": {
+      "lower": 0.7185054015491236,
+      "upper": 0.855017843401308
+    },
+    "brier": {
+      "lower": 0.09997620000433924,
+      "upper": 0.19889469477292068
+    }
+  },
+  "fold_summaries": [
+    {
+      "fold": 0,
+      "family": "stgcn",
+      "best_epoch": 12,
+      "best_validation_auroc": 0.8613863657216259,
+      "threshold": 0.075206458568573,
+      "positive_weight": 6.859903381642512,
+      "test": {
+        "n": 476,
+        "subjects": 4,
+        "incorrect": 195,
+        "auroc": 0.7079113057760744,
+        "balanced_accuracy": 0.6756455881011041,
+        "macro_f1": 0.6592788971367975,
+        "incorrect_recall": 0.764102564102564,
+        "specificity": 0.5871886120996441,
+        "brier": 0.27392039881378283,
+        "tn": 165,
+        "fp": 116,
+        "fn": 46,
+        "tp": 149
+      },
+      "gesture_prevalence_baseline": {
+        "n": 476,
+        "subjects": 4,
+        "incorrect": 195,
+        "auroc": 0.6373574231225477,
+        "balanced_accuracy": 0.5454421023816042,
+        "macro_f1": 0.5177817002658739,
+        "incorrect_recall": 0.6923076923076923,
+        "specificity": 0.398576512455516,
+        "brier": 0.2973189883960871,
+        "tn": 112,
+        "fp": 169,
+        "fn": 60,
+        "tp": 135
+      }
+    },
+    {
+      "fold": 1,
+      "family": "stgcn",
+      "best_epoch": 6,
+      "best_validation_auroc": 0.7094676736047154,
+      "threshold": 0.33266717195510864,
+      "positive_weight": 3.8666666666666667,
+      "test": {
+        "n": 548,
+        "subjects": 6,
+        "incorrect": 106,
+        "auroc": 0.869845470844361,
+        "balanced_accuracy": 0.8257278237855374,
+        "macro_f1": 0.763413581153557,
+        "incorrect_recall": 0.8301886792452831,
+        "specificity": 0.8212669683257918,
+        "brier": 0.1064340399750637,
+        "tn": 363,
+        "fp": 79,
+        "fn": 18,
+        "tp": 88
+      },
+      "gesture_prevalence_baseline": {
+        "n": 548,
+        "subjects": 6,
+        "incorrect": 106,
+        "auroc": 0.6965337659011355,
+        "balanced_accuracy": 0.6768761205498164,
+        "macro_f1": 0.6441477646845128,
+        "incorrect_recall": 0.5754716981132075,
+        "specificity": 0.7782805429864253,
+        "brier": 0.1417719660507695,
+        "tn": 344,
+        "fp": 98,
+        "fn": 45,
+        "tp": 61
+      }
+    },
+    {
+      "fold": 2,
+      "family": "stgcn",
+      "best_epoch": 8,
+      "best_validation_auroc": 0.8687158661251927,
+      "threshold": 0.5373170375823975,
+      "positive_weight": 4.136507936507937,
+      "test": {
+        "n": 616,
+        "subjects": 7,
+        "incorrect": 65,
+        "auroc": 0.7215970961887477,
+        "balanced_accuracy": 0.6433896412117828,
+        "macro_f1": 0.6696940245986795,
+        "incorrect_recall": 0.3230769230769231,
+        "specificity": 0.9637023593466425,
+        "brier": 0.10256141486280446,
+        "tn": 531,
+        "fp": 20,
+        "fn": 44,
+        "tp": 21
+      },
+      "gesture_prevalence_baseline": {
+        "n": 616,
+        "subjects": 7,
+        "incorrect": 65,
+        "auroc": 0.6605193354739635,
+        "balanced_accuracy": 0.6712271394667039,
+        "macro_f1": 0.6008864182692308,
+        "incorrect_recall": 0.5384615384615384,
+        "specificity": 0.8039927404718693,
+        "brier": 0.09632331759999084,
+        "tn": 443,
+        "fp": 108,
+        "fn": 30,
+        "tp": 35
+      }
+    },
+    {
+      "fold": 3,
+      "family": "stgcn",
+      "best_epoch": 3,
+      "best_validation_auroc": 0.8644578313253012,
+      "threshold": 0.26224228739738464,
+      "positive_weight": 3.735897435897436,
+      "test": {
+        "n": 364,
+        "subjects": 5,
+        "incorrect": 106,
+        "auroc": 0.855821266637414,
+        "balanced_accuracy": 0.7679172151528448,
+        "macro_f1": 0.765682941203137,
+        "incorrect_recall": 0.6792452830188679,
+        "specificity": 0.8565891472868217,
+        "brier": 0.13466047607165726,
+        "tn": 221,
+        "fp": 37,
+        "fn": 34,
+        "tp": 72
+      },
+      "gesture_prevalence_baseline": {
+        "n": 364,
+        "subjects": 5,
+        "incorrect": 106,
+        "auroc": 0.44019672370922913,
+        "balanced_accuracy": 0.4162644434693579,
+        "macro_f1": 0.4039363879703984,
+        "incorrect_recall": 0.3867924528301887,
+        "specificity": 0.44573643410852715,
+        "brier": 0.23640862971451332,
+        "tn": 115,
+        "fp": 143,
+        "fn": 65,
+        "tp": 41
+      }
+    },
+    {
+      "fold": 4,
+      "family": "stgcn",
+      "best_epoch": 1,
+      "best_validation_auroc": 0.8115568641884432,
+      "threshold": 0.34641632437705994,
+      "positive_weight": 2.4348785871964678,
+      "test": {
+        "n": 571,
+        "subjects": 8,
+        "incorrect": 56,
+        "auroc": 0.7635575589459084,
+        "balanced_accuracy": 0.7198509015256589,
+        "macro_f1": 0.5563287680590184,
+        "incorrect_recall": 0.7678571428571429,
+        "specificity": 0.6718446601941748,
+        "brier": 0.14612197120074824,
+        "tn": 346,
+        "fp": 169,
+        "fn": 13,
+        "tp": 43
+      },
+      "gesture_prevalence_baseline": {
+        "n": 571,
+        "subjects": 8,
+        "incorrect": 56,
+        "auroc": 0.5195735090152566,
+        "balanced_accuracy": 0.5145977808599168,
+        "macro_f1": 0.25949987589972695,
+        "incorrect_recall": 0.8214285714285714,
+        "specificity": 0.20776699029126214,
+        "brier": 0.13290839640587324,
+        "tn": 107,
+        "fp": 408,
+        "fn": 10,
+        "tp": 46
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "archive_bytes": 198985485,
+  "archive_md5": "c243bcdbd1492e4928032e158accdd29",
+  "archive_integrity_ok": true,
+  "raw_simplified_files": 2589,
+  "raw_subject_ids": 30,
+  "pre_exclusion_accepted_sequences": 2575,
+  "excluded_subjects": [
+    "217"
+  ],
+  "excluded_accepted_sequences": 61,
+  "accepted_sequences": 2514,
+  "rejected_sequences": 14,
+  "uncertain_label_rejections": 12,
+  "short_or_invalid_rejections": 2,
+  "accepted_subject_ids": 29,
+  "gestures": 9,
+  "correct_sequences": 1995,
+  "incorrect_sequences": 519,
+  "shape": [
+    2514,
+    3,
+    100,
+    25
+  ],
+  "raw_contract_ok": true,
+  "folds_from": "D:\\code\\From_11111\\data\\IntelliRehabDS\\prepared\\subject_folds.json",
+  "fold_assignments_preserved": true
+}

@@ -1,0 +1,45 @@
+{
+  "verdict": "CONDITIONAL-GO",
+  "failed_criteria": [
+    "absolute AUROC change <= 0.05"
+  ],
+  "interpretation": "All absolute performance, counterfactual, and directionality gates pass; the sole failure is a favorable AUROC increase larger than the prespecified stability band, indicating influence by subject 217 that must be disclosed.",
+  "gates": [
+    {
+      "criterion": "TCN AUROC >= 0.75",
+      "pass": true
+    },
+    {
+      "criterion": "TCN AUROC 95% CI lower > 0.50",
+      "pass": true
+    },
+    {
+      "criterion": "TCN balanced accuracy >= 0.75",
+      "pass": true
+    },
+    {
+      "criterion": "absolute AUROC change <= 0.05",
+      "pass": false
+    },
+    {
+      "criterion": "absolute balanced-accuracy change <= 0.05",
+      "pass": true
+    },
+    {
+      "criterion": "Full+Bone sequence success >= 0.85",
+      "pass": true
+    },
+    {
+      "criterion": "Full+Bone successful-participant rate >= 0.80",
+      "pass": true
+    },
+    {
+      "criterion": "Full+Bone bone-deviation reduction >= 0.40",
+      "pass": true
+    },
+    {
+      "criterion": "temporal tradeoff direction preserved",
+      "pass": true
+    }
+  ]
+}

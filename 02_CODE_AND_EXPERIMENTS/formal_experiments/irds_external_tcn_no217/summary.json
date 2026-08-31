@@ -1,0 +1,285 @@
+{
+  "run_contract": {
+    "data": "D:\\code\\From_11111\\data\\IntelliRehabDS\\prepared_no217\\irds_25j.npz",
+    "data_sha256": "f61be0fd92f58556559d08e5a900d23111871573b2e38112c71dcb520ccfa4e7",
+    "folds_file": "D:\\code\\From_11111\\data\\IntelliRehabDS\\prepared_no217\\subject_folds.json",
+    "folds_sha256": "0b4c2d553a184e651b6589e551bd028c3ca6da81e064a5687ccb98d3084e3bb8",
+    "shape": [
+      2514,
+      3,
+      100,
+      25
+    ],
+    "subjects": 29,
+    "gestures": 9,
+    "incorrect": 519,
+    "model": "tcn",
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "seed": 2026,
+    "epochs": 60,
+    "patience": 12,
+    "batch_size": 32,
+    "bootstrap_repetitions": 2000,
+    "device": "cuda",
+    "torch": "2.11.0+cu130"
+  },
+  "model": {
+    "n": 2514,
+    "subjects": 29,
+    "incorrect": 519,
+    "auroc": 0.895785707042172,
+    "balanced_accuracy": 0.8363756211337592,
+    "macro_f1": 0.7961042925581934,
+    "incorrect_recall": 0.8131021194605009,
+    "specificity": 0.8596491228070176,
+    "brier": 0.09437756075233364,
+    "tn": 1715,
+    "fp": 280,
+    "fn": 97,
+    "tp": 422
+  },
+  "gesture_prevalence_baseline": {
+    "n": 2514,
+    "subjects": 29,
+    "incorrect": 519,
+    "auroc": 0.5318276423235353,
+    "balanced_accuracy": 0.6033436191635158,
+    "macro_f1": 0.5356407897380582,
+    "incorrect_recall": 0.6377649325626205,
+    "specificity": 0.568922305764411,
+    "brier": 0.1720839371394344,
+    "tn": 1135,
+    "fp": 860,
+    "fn": 188,
+    "tp": 331
+  },
+  "subject_bootstrap_95ci": {
+    "auroc": {
+      "lower": 0.8228321091820714,
+      "upper": 0.9395928594506174
+    },
+    "balanced_accuracy": {
+      "lower": 0.7676536475859924,
+      "upper": 0.8756508483046339
+    },
+    "macro_f1": {
+      "lower": 0.6963010944454948,
+      "upper": 0.8518261732617606
+    },
+    "incorrect_recall": {
+      "lower": 0.6729514471994468,
+      "upper": 0.8847959877211721
+    },
+    "specificity": {
+      "lower": 0.7933894463158984,
+      "upper": 0.9111750462641753
+    },
+    "brier": {
+      "lower": 0.055205373662923815,
+      "upper": 0.1363447141554936
+    }
+  },
+  "fold_summaries": [
+    {
+      "fold": 0,
+      "family": "tcn",
+      "best_epoch": 37,
+      "best_validation_auroc": 0.9013441600146802,
+      "threshold": 0.025577517226338387,
+      "positive_weight": 6.909090909090909,
+      "test": {
+        "n": 476,
+        "subjects": 4,
+        "incorrect": 195,
+        "auroc": 0.9038050917054475,
+        "balanced_accuracy": 0.8387170362259331,
+        "macro_f1": 0.8405521114868741,
+        "incorrect_recall": 0.7948717948717948,
+        "specificity": 0.8825622775800712,
+        "brier": 0.1900371378764936,
+        "tn": 248,
+        "fp": 33,
+        "fn": 40,
+        "tp": 155
+      },
+      "gesture_prevalence_baseline": {
+        "n": 476,
+        "subjects": 4,
+        "incorrect": 195,
+        "auroc": 0.6587644858107491,
+        "balanced_accuracy": 0.5472123368920522,
+        "macro_f1": 0.4633845354463677,
+        "incorrect_recall": 0.8666666666666667,
+        "specificity": 0.2277580071174377,
+        "brier": 0.29642603050429,
+        "tn": 64,
+        "fp": 217,
+        "fn": 26,
+        "tp": 169
+      },
+      "checkpoint_sha256": "eaafc650dcf238d043102267565869a72d9640fa5ad3380d8549a7bb9d4364af"
+    },
+    {
+      "fold": 1,
+      "family": "tcn",
+      "best_epoch": 26,
+      "best_validation_auroc": 0.7634002578743783,
+      "threshold": 0.03787584602832794,
+      "positive_weight": 3.8666666666666667,
+      "test": {
+        "n": 487,
+        "subjects": 5,
+        "incorrect": 97,
+        "auroc": 0.9727200634417129,
+        "balanced_accuracy": 0.8895585514142215,
+        "macro_f1": 0.8227653201198175,
+        "incorrect_recall": 0.9278350515463918,
+        "specificity": 0.8512820512820513,
+        "brier": 0.04336515126070352,
+        "tn": 332,
+        "fp": 58,
+        "fn": 7,
+        "tp": 90
+      },
+      "gesture_prevalence_baseline": {
+        "n": 487,
+        "subjects": 5,
+        "incorrect": 97,
+        "auroc": 0.723116574147502,
+        "balanced_accuracy": 0.6990219402590536,
+        "macro_f1": 0.6627822532975292,
+        "incorrect_recall": 0.6185567010309279,
+        "specificity": 0.7794871794871795,
+        "brier": 0.1408131131386726,
+        "tn": 304,
+        "fp": 86,
+        "fn": 37,
+        "tp": 60
+      },
+      "checkpoint_sha256": "28e5090b4b10f4821afc8c002900eed6d3cee702b89507ce937382c831affc17"
+    },
+    {
+      "fold": 2,
+      "family": "tcn",
+      "best_epoch": 16,
+      "best_validation_auroc": 0.8605587452737712,
+      "threshold": 0.7926852107048035,
+      "positive_weight": 4.088235294117647,
+      "test": {
+        "n": 616,
+        "subjects": 7,
+        "incorrect": 65,
+        "auroc": 0.8586904928102751,
+        "balanced_accuracy": 0.775108194890409,
+        "macro_f1": 0.8357855994221195,
+        "incorrect_recall": 0.5538461538461539,
+        "specificity": 0.9963702359346642,
+        "brier": 0.0854611518421797,
+        "tn": 549,
+        "fp": 2,
+        "fn": 29,
+        "tp": 36
+      },
+      "gesture_prevalence_baseline": {
+        "n": 616,
+        "subjects": 7,
+        "incorrect": 65,
+        "auroc": 0.6605193354739635,
+        "balanced_accuracy": 0.6712271394667039,
+        "macro_f1": 0.6008864182692308,
+        "incorrect_recall": 0.5384615384615384,
+        "specificity": 0.8039927404718693,
+        "brier": 0.09667311955520791,
+        "tn": 443,
+        "fp": 108,
+        "fn": 30,
+        "tp": 35
+      },
+      "checkpoint_sha256": "3eec91c4647cac4834304fa4b1f4bbe2f7e50a597f10ea5ecf1e37a5fa2575ff"
+    },
+    {
+      "fold": 3,
+      "family": "tcn",
+      "best_epoch": 16,
+      "best_validation_auroc": 0.93944099378882,
+      "threshold": 0.11745263636112213,
+      "positive_weight": 3.735897435897436,
+      "test": {
+        "n": 364,
+        "subjects": 5,
+        "incorrect": 106,
+        "auroc": 0.9046731022378235,
+        "balanced_accuracy": 0.825947052800936,
+        "macro_f1": 0.8010928961748633,
+        "incorrect_recall": 0.8301886792452831,
+        "specificity": 0.8217054263565892,
+        "brier": 0.11337406039952844,
+        "tn": 212,
+        "fp": 46,
+        "fn": 18,
+        "tp": 88
+      },
+      "gesture_prevalence_baseline": {
+        "n": 364,
+        "subjects": 5,
+        "incorrect": 106,
+        "auroc": 0.44019672370922913,
+        "balanced_accuracy": 0.5195992394324996,
+        "macro_f1": 0.5125,
+        "incorrect_recall": 0.19811320754716982,
+        "specificity": 0.8410852713178295,
+        "brier": 0.23640862971451332,
+        "tn": 217,
+        "fp": 41,
+        "fn": 85,
+        "tp": 21
+      },
+      "checkpoint_sha256": "60f7f5d2443f31ff2714bbc81a2640580dbfc00e585d37414072a95f69ac9d27"
+    },
+    {
+      "fold": 4,
+      "family": "tcn",
+      "best_epoch": 44,
+      "best_validation_auroc": 0.8034596981965403,
+      "threshold": 0.0033817433286458254,
+      "positive_weight": 2.3671171171171173,
+      "test": {
+        "n": 571,
+        "subjects": 8,
+        "incorrect": 56,
+        "auroc": 0.9334604715672676,
+        "balanced_accuracy": 0.8363210818307906,
+        "macro_f1": 0.6312825112107623,
+        "incorrect_recall": 0.9464285714285714,
+        "specificity": 0.7262135922330097,
+        "brier": 0.05565053225566054,
+        "tn": 374,
+        "fp": 141,
+        "fn": 3,
+        "tp": 53
+      },
+      "gesture_prevalence_baseline": {
+        "n": 571,
+        "subjects": 8,
+        "incorrect": 56,
+        "auroc": 0.5195735090152566,
+        "balanced_accuracy": 0.5145977808599168,
+        "macro_f1": 0.25949987589972695,
+        "incorrect_recall": 0.8214285714285714,
+        "specificity": 0.20776699029126214,
+        "brier": 0.1354480884200903,
+        "tn": 107,
+        "fp": 408,
+        "fn": 10,
+        "tp": 46
+      },
+      "checkpoint_sha256": "88620bfdaca116841ad9b5442c7f0540a223247f0524c23a935640f9917c6995"
+    }
+  ]
+}
